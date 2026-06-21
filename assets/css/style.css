@@ -1,0 +1,31 @@
+.card{
+    background-color: cornsilk;
+}
+.card-header{
+    background-color:cornsilk;
+}
+.card-body{
+    background-color: rgb(180, 206, 169);
+}
+
+.card-footer{
+    background-color: cornsilk;
+}
+
+.spinner-overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+
+    z-index: 9999;
+}
